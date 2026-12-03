@@ -2,12 +2,11 @@
 
 ### 🚀 My Journey from Java Basics to Data Structures & Algorithms
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge](https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Learning-success?style=for-the-badge](https://img.shields.io/badge/Status-Learning-success?style=for-the-badge)" />
-\</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge">
+</p>
 ---
 
 ## 👨‍💻 About This Repository
@@ -87,8 +86,8 @@ I believe that programming is not just about writing code; it's about understand
 
 ---
 
-\<p align="center">
-&#x20; \<b>💻 Code. Learn. Practice. Repeat. 🔁\</b>
-&#x20; \<br/>
-&#x20; ⭐ If you find this repository useful, consider giving it a star!
-\</p>
+<p align="center">
+  <b>💻 Code. Learn. Practice. Repeat. 🔁</b>
+  <br>
+  ⭐ If you find this repository useful, consider giving it a star!
+</p>
