@@ -2,22 +2,18 @@ import java.util.*;
 
 public class control_statment{
     public static void main(String [] args){
-
         Scanner sc = new Scanner(System.in);
-        
-//================== Area of rectangle =============================
 
-        // int l,b,Area;
+//         int l,b,Area;
 
+//         System.out.print("Enter Length : ");
+//         l = sc.nextInt();
+//         System.out.print("Enter Breadth : ");
+//         b = sc.nextInt();
 
-        // System.out.print("Enter Length : ");
-        // l = sc.nextInt();
-        // System.out.print("Enter Breadth : ");
-        // b = sc.nextInt();
+//         Area = l * b ;
 
-        // Area = l * b ;
-
-        // System.out.println("Area of Rectangle : " + Area );
+//         System.out.println("Area of Rectangle : " + Area );
 
 //================== Average of 3 subject marks =============================
 
@@ -82,10 +78,10 @@ public class control_statment{
         // System.out.println(x);
         // System.out.println(y);
 
-        // int x = 5;
-        // int y = ++x;
-        // System.out.println(x);
-        // System.out.println(y);
+        int x = 5;
+        int y = ++x;
+        System.out.println(x);
+        System.out.println(y);
 
         // System.out.println(10 + 20 + "JAVA");
 
@@ -93,12 +89,12 @@ public class control_statment{
 
 //================== Use of logical opreator  ========================
 
-        int age;
-        System.out.print("Enter your age");
-        age = sc.nextInt();
-        if(age >= 18 &&  age <= 60){
-            System.out.println("You are elligible to Vote");
-        }
+        // int age;
+        // System.out.print("Enter your age");
+        // age = sc.nextInt();
+        // if(age >= 18 &&  age <= 60){
+        //     System.out.println("You are elligible to Vote");
+        // }
         
 
     }

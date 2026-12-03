@@ -17,7 +17,7 @@ public class Main {
         b = sc.nextInt();
 
         a = a + b;
-        b = a-b;
+        b = a - b;
         a = a - b;
 
         System.out.println("Reversed value of a : " + a);
